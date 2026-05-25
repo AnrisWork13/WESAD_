@@ -1,0 +1,28 @@
+# Data files - do not upload WESAD dataset or processed datasets
+*.csv
+*.pkl
+*.pickle
+*.npz
+*.parquet
+*.zip
+
+# Model files
+*.joblib
+*.h5
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environments
+.env
+venv/
+myenv/
